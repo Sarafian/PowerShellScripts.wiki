@@ -36,6 +36,10 @@ There is also the option to expand the downloaded archive.
 .\Get-Github.ps1 -User Sarafian -Repository PowerShellScripts -Tag v0.1 -Expand
 ```
 
+`Get-Github.ps1` will output 
+- the `FileInfo` for the archive it downloaded
+- the `DirectoryInfo` for archive's expanded folder when using the `-Expand` parameter
+
 ## Automation
 
 This is an example to download this repository and execute `Get-Github.ps1`. Please consider this as an example as it is self referencing
@@ -43,6 +47,17 @@ This is an example to download this repository and execute `Get-Github.ps1`. Ple
 ```powershell
 Save-Script -Name Get-Github -Path $env:TEMP -Force
 & "$($env:TEMP)\Get-Github.ps1" -User Sarafian -Repository PowerShellScripts -Expand
+```
+
+outputs
+
+```powershell
+    Directory: C:\Users\asarafian\AppData\Local\Temp\PowerShellScripts
+
+
+Mode                LastWriteTime         Length Name
+----                -------------         ------ ----
+d-----        26-Oct-16   8:40 AM                PowerShellScripts-master
 ```
 
 ## Relative links
