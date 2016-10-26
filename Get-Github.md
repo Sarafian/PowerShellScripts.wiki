@@ -47,4 +47,4 @@ Save-Script -Name Get-Github -Path $env:TEMP -Force
 
 ## Relative links
 
-- Blog post [Get-Github.ps1 script on Powershell gallery](https://sarafian.github.io/post/powershell/get-github-script/)
+- [Get-Github.ps1 script on Powershell gallery](https://sarafian.github.io/post/powershell/get-github-script/) blog post.
