@@ -1,3 +1,4 @@
+## Information
 [Get-Github.ps1](Source\Scripts\Github\Get-Github.ps1) downloads archives from github for the following cases
 
 **Repository**
@@ -5,6 +6,20 @@
 - Specified branch.
 - Specified released artifact.
 
+
+## Install from gallery
+
+```powershell
+Install-Script -Name Get-Github -Scope CurrentUser -Force
+```
+
+## Save from gallery
+
+```powershell
+Save-Script -Name Get-Github -Path $env:TEMP -Force
+```
+
+## Using
 Using the script for this repository would look like this 
 
 ```powershell
@@ -20,3 +35,13 @@ There is also the option to expand the downloaded archive.
 .\Get-Github.ps1 -User Sarafian -Repository PowerShellScripts -Branch develop -Expand
 .\Get-Github.ps1 -User Sarafian -Repository PowerShellScripts -Tag v0.1 -Expand
 ```
+
+## Automation
+
+This is an example to download this repository and execute `Get-Github.ps1`. Please consider this as an example as it is self referencing
+
+```powershell
+Save-Script -Name Get-Github -Path $env:TEMP -Force
+& "$($env:TEMP)\Get-Github.ps1" -User Sarafian -Repository PowerShellScripts -Expand
+```
+
