@@ -1,11 +1,12 @@
 ## Information
-[Get-Github.ps1](Source\Scripts\Github\Get-Github.ps1) downloads archives from github for the following cases
+[Get-Github](https://www.powershellgallery.com/packages/Get-Github/) downloads archives from github for the following cases. 
 
 **Repository**
 - Default branch `master`.
 - Specified branch.
 - Specified released artifact.
 
+The script is available on PowerShell gallery.
 
 ## Install from gallery
 
